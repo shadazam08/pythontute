@@ -5,12 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e0fd4c7b-5bd5-462a-976e-0d7bd0131982" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="README" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -19,59 +27,59 @@
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000000002" />
-      <entry key="S30" value="1.0000110847302732" />
-      <entry key="S60" value="1.005677122904575" />
-      <entry key="M2" value="1.129955289568149" />
-      <entry key="M5" value="1.8537600428326542" />
-      <entry key="M10" value="2.600116595087056" />
-      <entry key="M15" value="2.9729874896021236" />
-      <entry key="M30" value="3.4328435785721125" />
-      <entry key="H1" value="3.7015658964011675" />
-      <entry key="H2" value="3.846871539197955" />
-      <entry key="H4" value="3.9224320886116795" />
-      <entry key="D1" value="3.9869303667322002" />
-      <entry key="W1" value="3.9981294109070666" />
+      <entry key="S2" value="1.0000000000000044" />
+      <entry key="S5" value="1.0000036816761446" />
+      <entry key="S10" value="1.0040147937774864" />
+      <entry key="S30" value="1.458987048488982" />
+      <entry key="S60" value="2.7250603233023885" />
+      <entry key="M2" value="7.083027364923374" />
+      <entry key="M5" value="29.57567064921922" />
+      <entry key="M10" value="63.60371380613813" />
+      <entry key="M15" value="87.46105637092379" />
+      <entry key="M30" value="126.33696554808402" />
+      <entry key="H1" value="155.4673611439346" />
+      <entry key="H2" value="173.67064878844215" />
+      <entry key="H4" value="183.90486329495687" />
+      <entry key="D1" value="193.08726873299497" />
+      <entry key="W1" value="194.7251447128338" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.555788193475291E-144" />
-      <entry key="MS500" value="1.7313708220149987E-29" />
-      <entry key="S2" value="6.450561550412863E-8" />
-      <entry key="S5" value="0.0013299613172552396" />
-      <entry key="S10" value="0.03646863470511666" />
-      <entry key="S30" value="0.3316193280010226" />
-      <entry key="S60" value="0.5758639839415404" />
-      <entry key="M2" value="0.758857024703297" />
-      <entry key="M5" value="0.8954966870582122" />
-      <entry key="M10" value="0.946306867278375" />
-      <entry key="M15" value="0.9638763576043299" />
-      <entry key="M30" value="0.9817720497163941" />
-      <entry key="H1" value="0.9908441096945544" />
-      <entry key="H2" value="0.9954115278087523" />
-      <entry key="H4" value="0.9977031260894957" />
-      <entry key="D1" value="0.9996168208033228" />
-      <entry key="W1" value="0.9999452511232623" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.518204105461901E-226" />
+      <entry key="S2" value="4.6104303071602185E-57" />
+      <entry key="S5" value="2.9207647903986854E-23" />
+      <entry key="S10" value="5.4044100421773005E-12" />
+      <entry key="S30" value="1.7548881071055954E-4" />
+      <entry key="S60" value="0.013247226115412286" />
+      <entry key="M2" value="0.11521199516748104" />
+      <entry key="M5" value="0.4616503395692739" />
+      <entry key="M10" value="0.9545703777246755" />
+      <entry key="M15" value="1.373181428055951" />
+      <entry key="M30" value="2.1924241183686" />
+      <entry key="H1" value="2.9077856761050906" />
+      <entry key="H2" value="3.3943970694780963" />
+      <entry key="H4" value="3.680380108059492" />
+      <entry key="D1" value="3.9442062100617097" />
+      <entry key="W1" value="3.9919650283578476" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8394582715429774E-10" />
-      <entry key="MS500" value="0.011296346051138651" />
-      <entry key="S2" value="0.3260126952137783" />
-      <entry key="S5" value="0.6393603039251299" />
-      <entry key="S10" value="0.8249696502455572" />
-      <entry key="S30" value="1.223444951230901" />
-      <entry key="S60" value="1.5123652693511764" />
-      <entry key="M2" value="1.8466093496726248" />
-      <entry key="M5" value="2.7259410668583297" />
-      <entry key="M10" value="3.531980100994056" />
-      <entry key="M15" value="3.92633637479203" />
-      <entry key="M30" value="4.408804575581402" />
-      <entry key="H1" value="4.68934577733991" />
-      <entry key="H2" value="4.8407081901462075" />
-      <entry key="H4" value="4.919336675478114" />
-      <entry key="D1" value="4.9864125198844516" />
-      <entry key="W1" value="4.998055384677236" />
+      <entry key="MS100" value="0.9201876506248751" />
+      <entry key="MS500" value="0.9835020740262483" />
+      <entry key="S2" value="0.9958497530944626" />
+      <entry key="S5" value="0.9983415021075718" />
+      <entry key="S10" value="1.0031776759186601" />
+      <entry key="S30" value="1.4586186074074359" />
+      <entry key="S60" value="2.736646618562376" />
+      <entry key="M2" value="7.1924028417347765" />
+      <entry key="M5" value="30.02736903548448" />
+      <entry key="M10" value="64.54674978030602" />
+      <entry key="M15" value="88.82217386756197" />
+      <entry key="M30" value="128.5185032755814" />
+      <entry key="H1" value="158.36738002588007" />
+      <entry key="H2" value="177.06033379197586" />
+      <entry key="H4" value="187.5826379597316" />
+      <entry key="D1" value="197.0310017830277" />
+      <entry key="W1" value="198.71704113257172" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -79,6 +87,9 @@
   "fromUser": false
 }]]></component>
   <component name="ProjectId" id="3N57ceV7lBLaAmVxtl7L7EW3JzN" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -87,18 +98,78 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.task1.executor": "Run",
+    "Python.task2.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "dev",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "actions.on.save"
   }
 }]]></component>
+  <component name="RunManager" selected="Python.task2">
+    <configuration name="task1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ShadAzam_BasicPythonConcepts_Assignment1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ShadAzam_BasicPythonConcepts_Assignment1/task1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="task2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ShadAzam_BasicPythonConcepts_Assignment1" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ShadAzam_BasicPythonConcepts_Assignment1/task2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.task2" />
+        <item itemvalue="Python.task1" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
