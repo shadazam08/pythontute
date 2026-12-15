@@ -5,8 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e0fd4c7b-5bd5-462a-976e-0d7bd0131982" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/python.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/python.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practice/deleting_keys.py" beforeDir="false" afterPath="$PROJECT_DIR$/practice/deleting_keys.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,60 +28,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000077148006494" />
-      <entry key="S2" value="1.0585480951285917" />
-      <entry key="S5" value="1.562576758290303" />
-      <entry key="S10" value="2.8460184849003953" />
-      <entry key="S30" value="8.775920452575077" />
-      <entry key="S60" value="16.257077707561933" />
-      <entry key="M2" value="26.936205261900035" />
-      <entry key="M5" value="47.75089808759711" />
-      <entry key="M10" value="74.30765387371363" />
-      <entry key="M15" value="100.36759274149159" />
-      <entry key="M30" value="188.15861124701206" />
-      <entry key="H1" value="358.734599596313" />
-      <entry key="H2" value="574.1767841550334" />
-      <entry key="H4" value="758.991548679805" />
-      <entry key="D1" value="980.0181259591556" />
-      <entry key="W1" value="1026.057911702116" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000068945982" />
+      <entry key="S10" value="1.000226558413874" />
+      <entry key="S30" value="1.4051834940912566" />
+      <entry key="S60" value="4.879476545168293" />
+      <entry key="M2" value="16.964032583610383" />
+      <entry key="M5" value="51.821360660197016" />
+      <entry key="M10" value="84.93695707807505" />
+      <entry key="M15" value="105.5336180408409" />
+      <entry key="M30" value="151.45490543166963" />
+      <entry key="H1" value="218.04507660684092" />
+      <entry key="H2" value="298.90173242556915" />
+      <entry key="H4" value="439.29292806760856" />
+      <entry key="D1" value="1293.4375141405928" />
+      <entry key="W1" value="1745.3009457404069" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.914222493054851E-221" />
-      <entry key="S5" value="9.550660070789545E-89" />
-      <entry key="S10" value="9.77274785866287E-45" />
-      <entry key="S30" value="2.138596001465813E-15" />
-      <entry key="S60" value="4.7339428796545385E-8" />
-      <entry key="M2" value="2.624256269954399E-4" />
-      <entry key="M5" value="0.0653423118281435" />
-      <entry key="M10" value="0.4968009778724987" />
-      <entry key="M15" value="1.0659138991504464" />
-      <entry key="M30" value="2.6619092950590444" />
-      <entry key="H1" value="4.962758813670197" />
-      <entry key="H2" value="7.54533580424899" />
-      <entry key="H4" value="9.723278208862466" />
-      <entry key="D1" value="12.351567296127127" />
-      <entry key="W1" value="12.90442177210382" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.8825740295197632E-196" />
+      <entry key="S10" value="1.3720692523591524E-98" />
+      <entry key="S30" value="2.3970735363457396E-33" />
+      <entry key="S60" value="5.162329211559259E-17" />
+      <entry key="M2" value="9.748770016022286E-9" />
+      <entry key="M5" value="0.0012874767977880718" />
+      <entry key="M10" value="0.07798591873188543" />
+      <entry key="M15" value="0.33361415592096205" />
+      <entry key="M30" value="1.602586878740618" />
+      <entry key="H1" value="3.8620201618406687" />
+      <entry key="H2" value="6.388291837833662" />
+      <entry key="H4" value="9.31732919684367" />
+      <entry key="D1" value="21.618541940023334" />
+      <entry key="W1" value="27.728791597459118" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9201876506248751" />
-      <entry key="MS500" value="0.983509630058589" />
-      <entry key="S2" value="1.0540923668232032" />
-      <entry key="S5" value="1.5596731580278247" />
-      <entry key="S10" value="2.8430891413260517" />
-      <entry key="S30" value="8.771976603483532" />
-      <entry key="S60" value="16.251312489556785" />
-      <entry key="M2" value="26.924369643630957" />
-      <entry key="M5" value="47.791459585497975" />
-      <entry key="M10" value="74.7736354623625" />
-      <entry key="M15" value="101.40140974466813" />
-      <entry key="M30" value="190.7900431570401" />
-      <entry key="H1" value="363.67134896804737" />
-      <entry key="H2" value="581.7027196862895" />
-      <entry key="H4" value="768.7023755053153" />
-      <entry key="D1" value="992.3670620433782" />
-      <entry key="W1" value="1038.9619408795638" />
+      <entry key="MS100" value="0.8293195458144417" />
+      <entry key="MS500" value="0.963261894020148" />
+      <entry key="S2" value="0.9906861581012825" />
+      <entry key="S5" value="0.9962640083842187" />
+      <entry key="S10" value="0.9983566541334888" />
+      <entry key="S30" value="1.404459084923817" />
+      <entry key="S60" value="4.878687376919505" />
+      <entry key="M2" value="16.962894960721517" />
+      <entry key="M5" value="51.82122235570507" />
+      <entry key="M10" value="85.01179390260397" />
+      <entry key="M15" value="105.86038848307243" />
+      <entry key="M30" value="153.04164044686408" />
+      <entry key="H1" value="221.88662386329997" />
+      <entry key="H2" value="305.27197049766" />
+      <entry key="H4" value="448.5968183823726" />
+      <entry key="D1" value="1315.051107835746" />
+      <entry key="W1" value="1773.0288440571728" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -95,39 +96,43 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.continue_break.executor": "Run",
-    "Python.dice_game.executor": "Run",
-    "Python.higestValue.executor": "Run",
-    "Python.min_max.executor": "Run",
-    "Python.star_pattern.executor": "Run",
-    "Python.task1 (1).executor": "Run",
-    "Python.task1.executor": "Run",
-    "Python.task2 (1).executor": "Run",
-    "Python.task2.executor": "Run",
-    "Python.word_count.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "dev",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/project/pythontute",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.stylelint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.stylelint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "editor.preferences.appearance"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.continue_break.executor&quot;: &quot;Run&quot;,
+    &quot;Python.deleting_keys.executor&quot;: &quot;Run&quot;,
+    &quot;Python.dice_game.executor&quot;: &quot;Run&quot;,
+    &quot;Python.guess_the number.executor&quot;: &quot;Run&quot;,
+    &quot;Python.higestValue.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lambda_fun.executor&quot;: &quot;Run&quot;,
+    &quot;Python.min_max.executor&quot;: &quot;Run&quot;,
+    &quot;Python.simple_banking_app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.star_pattern.executor&quot;: &quot;Run&quot;,
+    &quot;Python.task1 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.task1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.task2 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.task2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.word_count.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/project/pythontute&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.stylelint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.stylelint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;
   }
-}]]></component>
+}</component>
   <component name="PyConsoleOptionsProvider">
     <option name="myPythonConsoleState">
       <console-settings module-name="python" is-module-sdk="true">
@@ -138,6 +143,7 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\project\pythontute" />
       <recent name="D:\python" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -247,10 +253,10 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.task1 (1)" />
-        <item itemvalue="Python.task2 (1)" />
         <item itemvalue="Python.task2" />
+        <item itemvalue="Python.task2 (1)" />
         <item itemvalue="Python.task1" />
+        <item itemvalue="Python.task1 (1)" />
       </list>
     </recent_temporary>
   </component>
@@ -273,6 +279,15 @@
       <workItem from="1796965018567" duration="3876000" />
       <workItem from="1796991025839" duration="2476000" />
       <workItem from="1796993542286" duration="726000" />
+      <workItem from="1797046811936" duration="51000" />
+      <workItem from="1797047203034" duration="9041000" />
+      <workItem from="1797131769491" duration="1628000" />
+      <workItem from="1797135082110" duration="1939000" />
+      <workItem from="1797137109609" duration="761000" />
+      <workItem from="1797137993014" duration="1542000" />
+      <workItem from="1797139610829" duration="1106000" />
+      <workItem from="1797263144014" duration="2307000" />
+      <workItem from="1797304517994" duration="7021000" />
     </task>
     <servers />
   </component>
@@ -292,11 +307,17 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/pythontute$dice_game.coverage" NAME="dice_game Coverage Results" MODIFIED="1796992119735" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
+    <SUITE FILE_PATH="coverage/pythontute$task1.coverage" NAME="task1 Coverage Results" MODIFIED="1797091126328" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Shad_Azam_Assignment_3" />
+    <SUITE FILE_PATH="coverage/pythontute$guess_the_number.coverage" NAME="guess_the number Coverage Results" MODIFIED="1797049309763" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
     <SUITE FILE_PATH="coverage/pythontute$continue_break.coverage" NAME="continue_break Coverage Results" MODIFIED="1796978245292" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
     <SUITE FILE_PATH="coverage/pythontute$star_pattern.coverage" NAME="star_pattern Coverage Results" MODIFIED="1796991435856" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
+    <SUITE FILE_PATH="coverage/pythontute$simple_banking_app.coverage" NAME="simple_banking_app Coverage Results" MODIFIED="1797307521129" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
     <SUITE FILE_PATH="coverage/pythontute$task1__1_.coverage" NAME="task1 (1) Coverage Results" MODIFIED="1796976369749" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Shad_Azam_Assignment_2" />
-    <SUITE FILE_PATH="coverage/pythontute$min_max.coverage" NAME="min_max Coverage Results" MODIFIED="1796976685863" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
-    <SUITE FILE_PATH="coverage/pythontute$higestValue.coverage" NAME="higestValue Coverage Results" MODIFIED="1796976570691" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
     <SUITE FILE_PATH="coverage/pythontute$word_count.coverage" NAME="word_count Coverage Results" MODIFIED="1796994003688" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
+    <SUITE FILE_PATH="coverage/pythontute$higestValue.coverage" NAME="higestValue Coverage Results" MODIFIED="1796976570691" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
+    <SUITE FILE_PATH="coverage/pythontute$deleting_keys.coverage" NAME="deleting_keys Coverage Results" MODIFIED="1797047579548" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
+    <SUITE FILE_PATH="coverage/pythontute$task2.coverage" NAME="task2 Coverage Results" MODIFIED="1797132094051" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Shad_Azam_Assignment_3" />
+    <SUITE FILE_PATH="coverage/pythontute$min_max.coverage" NAME="min_max Coverage Results" MODIFIED="1796976685863" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
+    <SUITE FILE_PATH="coverage/pythontute$lambda_fun.coverage" NAME="lambda_fun Coverage Results" MODIFIED="1797139398584" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/practice" />
   </component>
 </project>

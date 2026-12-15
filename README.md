@@ -25,6 +25,7 @@ If you are learning Python or following a similar **Basic-to-Advanced Python roa
 pythontute/
 ├── Shad_Azam_Assignment_1/ 
 ├── Shad_Azam_Assignment_2/
+├── Shad_Azam_Assignment_3/
 ├── main.py
 └── README.md
 ```
@@ -55,6 +56,21 @@ pythontute/
   * Uses a `for` loop to iterate through numbers `1` to `50`.
   * Computes and display the cumulative sum(`1275`).
 
+### Assignment 3: Function & Module in Python (`Shad_Azam_Assignment_3/`)
+*Mapped to **Module 04: Function & Module in Python***
+
+* **Task 1 - Calculate Factorial Using a Function:**
+  * Define a function named `factorial` that takes a number as an argument and calculates its factorial using a loop or recursion.
+  * Returns the calculated factorial.
+  * Call the function with a simple number and print the output (e.g., for input `5`, the factorial is `120`).
+* **Task 2 - SUsing the Math Module for Calculations:**
+  * Asks the user for a number as input.
+  * Uses Python's `math` module to calculate:
+    * **Square root** of the number
+    * **Natural logarithm** (log base *e*) of the number
+    * **Sine** of the number (in radians)
+  * Display the calculated results(e.g., for input `25`: Square root = `5.0`, Logarithm = `3.2188758248682006`, Sine = `-0.13235175009777303`).
+  
 ---
 
 ## How to Use & Run Locally
