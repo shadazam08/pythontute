@@ -1,0 +1,5 @@
+This file is overwriting unsing 'w' mode in python.
+Have a nice day!.
+This content has been written unsing 'a' mode
+'a' mode used to add content at the end of the file.
+Goodbye!
