@@ -26,6 +26,7 @@ pythontute/
 ├── Shad_Azam_Assignment_1/ 
 ├── Shad_Azam_Assignment_2/
 ├── Shad_Azam_Assignment_3/
+├── Shad_Azam_Assignment_4/
 ├── main.py
 └── README.md
 ```
@@ -70,6 +71,19 @@ pythontute/
     * **Natural logarithm** (log base *e*) of the number
     * **Sine** of the number (in radians)
   * Display the calculated results(e.g., for input `25`: Square root = `5.0`, Logarithm = `3.2188758248682006`, Sine = `-0.13235175009777303`).
+
+### Assignment 4: Files, Exception, and Error in Python (`Shad_Azam_Assignment_4/`)
+*Mapped to **Module 05: Files, Exception, and Error in Python***
+
+  * **Task 1: Read a File and Handle Errors**
+    * Opens and reads a text file named `sample.txt`.
+    * Prints the content line by line.
+    * Handles errors gracefully if the file does not exist (e.g., displaying an error message when `sample.txt` is not found).
+
+* **Task 2: Write and Append Data to a File**
+  * Takes user input and writes it to a fiole named `oputput.txt`.
+  * Appends additional data to the same file.
+  * Reads and displays the final content of `output.txt` (e.g., writing `Hello, Python!`, appending `Learning file handling file handling in python.` and printing the final content).
   
 ---
 
